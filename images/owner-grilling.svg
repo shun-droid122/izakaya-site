@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" role="img" aria-label="炭火で焼き鳥を焼く30代の男性店主">
+  <defs>
+    <linearGradient id="o-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c2a1d"/>
+      <stop offset="1" stop-color="#1f130e"/>
+    </linearGradient>
+    <radialGradient id="o-glow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#ff8a2b" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ff8a2b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="o-ember" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd35e"/>
+      <stop offset="1" stop-color="#e0461c"/>
+    </linearGradient>
+    <linearGradient id="o-meat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d68a3e"/>
+      <stop offset="1" stop-color="#8f4d1b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="300" height="400" fill="url(#o-bg)"/>
+
+  <!-- 炭火の光 -->
+  <ellipse cx="150" cy="312" rx="150" ry="80" fill="url(#o-glow)"/>
+
+  <!-- 煙 -->
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.1">
+    <path d="M104 286 q-16 -34 2 -64 q16 -28 0 -56"/>
+    <path d="M150 280 q16 -34 -2 -64 q-16 -28 0 -56"/>
+    <path d="M198 286 q-16 -34 2 -64 q16 -28 0 -56"/>
+  </g>
+
+  <!-- 店主 -->
+  <!-- 胴体（藍色の作務衣） -->
+  <path d="M96 300 L92 206 Q96 180 120 172 L180 172 Q204 180 208 206 L204 300 Z" fill="#27496e"/>
+  <path d="M150 172 L132 200 L150 214 L168 200 Z" fill="#1c3653"/>
+  <line x1="150" y1="214" x2="150" y2="300" stroke="#1c3653" stroke-width="3"/>
+
+  <!-- 首 -->
+  <rect x="138" y="150" width="24" height="26" rx="8" fill="#e3aa78"/>
+
+  <!-- 顔 -->
+  <ellipse cx="150" cy="124" rx="38" ry="42" fill="#eab886"/>
+  <!-- あご・無精ひげ（30代の雰囲気） -->
+  <path d="M120 136 q30 30 60 0 q-6 26 -30 28 q-24 -2 -30 -28z" fill="#caa06e" opacity="0.55"/>
+  <g fill="#3a2a22" opacity="0.5">
+    <circle cx="132" cy="150" r="1"/><circle cx="140" cy="156" r="1"/><circle cx="150" cy="159" r="1"/>
+    <circle cx="160" cy="156" r="1"/><circle cx="168" cy="150" r="1"/><circle cx="126" cy="142" r="1"/>
+    <circle cx="174" cy="142" r="1"/>
+  </g>
+
+  <!-- 髪 -->
+  <path d="M112 112 Q110 78 150 76 Q190 78 188 112 Q180 96 150 96 Q120 96 112 112Z" fill="#241a16"/>
+  <!-- もみあげ -->
+  <path d="M113 110 q-4 14 4 24 l4 -2 q-6 -12 -2 -22z" fill="#241a16"/>
+  <path d="M187 110 q4 14 -4 24 l-4 -2 q6 -12 2 -22z" fill="#241a16"/>
+
+  <!-- 鉢巻き -->
+  <rect x="110" y="100" width="80" height="14" rx="3" fill="#f3ece0"/>
+  <circle cx="150" cy="107" r="6" fill="#c0392b"/>
+  <!-- 結び目 -->
+  <path d="M186 102 l16 -6 l-4 12 l14 2 l-16 8 l-2 -10z" fill="#f3ece0"/>
+
+  <!-- 眉・目・口 -->
+  <g stroke="#2a1c16" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="128" y1="116" x2="142" y2="118"/>
+    <line x1="158" y1="118" x2="172" y2="116"/>
+  </g>
+  <circle cx="135" cy="126" r="3" fill="#2a1c16"/>
+  <circle cx="165" cy="126" r="3" fill="#2a1c16"/>
+  <path d="M138 142 q12 9 24 0" fill="none" stroke="#7d4a30" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 腕（袖をまくった前腕）と手 -->
+  <path d="M100 210 Q86 244 118 262 L132 250 Q108 238 116 212 Z" fill="#27496e"/>
+  <path d="M200 210 Q214 244 182 262 L168 250 Q192 238 184 212 Z" fill="#27496e"/>
+  <rect x="116" y="246" width="22" height="22" rx="9" fill="#e3aa78"/>
+  <rect x="162" y="246" width="22" height="22" rx="9" fill="#e3aa78"/>
+
+  <!-- 手に持つ串 -->
+  <g transform="rotate(-6 150 258)">
+    <rect x="96" y="254" width="108" height="6" rx="3" fill="#cdab74"/>
+    <rect x="112" y="245" width="26" height="22" rx="9" fill="url(#o-meat)" stroke="#5e3413" stroke-width="2"/>
+    <rect x="146" y="245" width="26" height="22" rx="9" fill="url(#o-meat)" stroke="#5e3413" stroke-width="2"/>
+  </g>
+
+  <!-- コンロ（七輪・焼き台） -->
+  <rect x="44" y="300" width="212" height="64" rx="10" fill="#171311"/>
+  <rect x="44" y="300" width="212" height="14" rx="7" fill="#2b2320"/>
+  <!-- 炭・熾火 -->
+  <rect x="56" y="306" width="188" height="18" rx="6" fill="#3a1c10"/>
+  <g fill="url(#o-ember)">
+    <ellipse cx="80" cy="315" rx="10" ry="5"/><ellipse cx="118" cy="316" rx="11" ry="5"/>
+    <ellipse cx="156" cy="315" rx="10" ry="5"/><ellipse cx="194" cy="316" rx="11" ry="5"/>
+    <ellipse cx="224" cy="315" rx="9" ry="4"/>
+  </g>
+  <!-- 焼き台に並ぶ串 -->
+  <g stroke="#5e3413" stroke-width="2">
+    <g transform="translate(0,0)">
+      <rect x="58" y="298" width="184" height="5" rx="2.5" fill="#cdab74" stroke="none"/>
+      <rect x="86" y="292" width="22" height="16" rx="6" fill="url(#o-meat)"/>
+      <rect x="140" y="292" width="22" height="16" rx="6" fill="url(#o-meat)"/>
+      <rect x="194" y="292" width="22" height="16" rx="6" fill="url(#o-meat)"/>
+    </g>
+  </g>
+</svg>

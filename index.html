@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>居酒屋 燗（かん） | 炭火焼き鳥と地酒の店</title>
+  <meta name="description" content="朝引きの国産鶏を備長炭で焼き上げる焼き鳥が自慢の居酒屋『燗』。仕事帰りに、仲間と、ふらりと一杯。" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">燗</span>
+        <span class="logo__text">居酒屋 燗</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about">お店について</a>
+        <a href="#menu">お品書き</a>
+        <a href="#gallery">店内の様子</a>
+        <a href="#info">店舗情報</a>
+        <a href="#reserve" class="nav__cta">ご予約</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__sub">炭火焼き鳥と地酒の店</p>
+      <h1 class="hero__title">今日のおつかれに、<br />一本の幸せを。</h1>
+      <p class="hero__lead">仕事帰りに、仲間と、ふらりと一人で。<br />朝引きの国産鶏を備長炭で焼き上げる焼き鳥と、全国から集めた地酒でお待ちしています。</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">お品書きを見る</a>
+        <a href="#reserve" class="btn btn--ghost">ご予約はこちら</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- お店について -->
+  <section class="section" id="about">
+    <div class="section__head">
+      <p class="section__en">ABOUT</p>
+      <h2 class="section__title">お店について</h2>
+    </div>
+    <div class="about">
+      <div class="about__text">
+        <h3>一本ずつ、炭火で丁寧に。鶏にこだわる焼き鳥屋。</h3>
+        <p>
+          自慢は、毎朝仕入れる朝引きの国産鶏。
+          もも・むね・砂肝・ぼんじり——部位ごとの旨さを引き出すよう、
+          備長炭の遠火でじっくり焼き上げます。
+          一本ずつ手打ちした串だからこその、ふっくらとした火入れをお楽しみください。
+        </p>
+        <p>
+          焼き台に立つのは店主自ら。一本一本、火の様子を見ながら焼き上げます。
+          日本酒は常時30種以上。鶏料理に寄り添う一杯を、お好みに合わせてご提案します。
+          肩肘張らずに、ゆっくり過ごしていただける一軒です。
+        </p>
+      </div>
+      <ul class="about__features">
+        <li>
+          <span class="about__icon">鶏</span>
+          <h4>朝引きの国産鶏</h4>
+          <p>毎朝仕入れる新鮮な鶏だけを使用。</p>
+        </li>
+        <li>
+          <span class="about__icon">炭</span>
+          <h4>備長炭の炭火焼き</h4>
+          <p>遠赤外線で外は香ばしく、中はジューシー。</p>
+        </li>
+        <li>
+          <span class="about__icon">酒</span>
+          <h4>全国の地酒30種以上</h4>
+          <p>鶏に合う一杯を季節ごとにご用意。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- お品書き -->
+  <section class="section section--dark" id="menu">
+    <div class="section__head">
+      <p class="section__en">MENU</p>
+      <h2 class="section__title">お品書き</h2>
+    </div>
+
+    <div class="menu">
+      <div class="menu__col">
+        <h3 class="menu__cat">炭火 焼き鳥</h3>
+        <ul class="menu__list">
+          <li><span>焼き鳥盛り合わせ（5本）</span><span class="menu__price">780円</span></li>
+          <li><span>もも串</span><span class="menu__price">220円</span></li>
+          <li><span>ねぎま</span><span class="menu__price">220円</span></li>
+          <li><span>つくね 月見だれ</span><span class="menu__price">240円</span></li>
+          <li><span>砂肝の塩焼き</span><span class="menu__price">190円</span></li>
+          <li><span>ぼんじり</span><span class="menu__price">220円</span></li>
+          <li><span>名物 鶏皮パリパリ焼き</span><span class="menu__price">240円</span></li>
+        </ul>
+      </div>
+
+      <div class="menu__col">
+        <h3 class="menu__cat">鶏の逸品</h3>
+        <ul class="menu__list">
+          <li><span>名物 チキン南蛮 自家製タルタル</span><span class="menu__price">680円</span></li>
+          <li><span>鶏の唐揚げ</span><span class="menu__price">580円</span></li>
+          <li><span>朝引き鶏のたたき</span><span class="menu__price">780円</span></li>
+          <li><span>ささみの梅しそ天ぷら</span><span class="menu__price">580円</span></li>
+          <li><span>濃厚 鶏白湯スープ</span><span class="menu__price">480円</span></li>
+        </ul>
+      </div>
+
+      <div class="menu__col">
+        <h3 class="menu__cat">お飲み物</h3>
+        <ul class="menu__list">
+          <li><span>生ビール</span><span class="menu__price">550円</span></li>
+          <li><span>日本酒（一合）</span><span class="menu__price">480円〜</span></li>
+          <li><span>レモンサワー</span><span class="menu__price">450円</span></li>
+          <li><span>梅酒ロック</span><span class="menu__price">480円</span></li>
+          <li><span>ソフトドリンク各種</span><span class="menu__price">350円</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="menu__note">※価格はすべて税込です。仕入れにより内容が変わる場合がございます。</p>
+  </section>
+
+  <!-- ギャラリー -->
+  <section class="section" id="gallery">
+    <div class="section__head">
+      <p class="section__en">GALLERY</p>
+      <h2 class="section__title">店内の様子</h2>
+    </div>
+    <div class="gallery">
+      <figure class="gallery__item">
+        <img src="images/yakitori.jpg" alt="炭火で焼いた焼き鳥の盛り合わせ" loading="lazy" />
+        <figcaption>名物 炭火焼き鳥</figcaption>
+      </figure>
+      <figure class="gallery__item">
+        <img src="images/chicken-nanban.jpg" alt="タルタルソースをかけたチキン南蛮" loading="lazy" />
+        <figcaption>名物 チキン南蛮</figcaption>
+      </figure>
+      <figure class="gallery__item">
+        <img src="images/owner-grilling.jpg" alt="炭火で焼き鳥を焼く店主" loading="lazy" />
+        <figcaption>一本ずつ焼き上げる店主</figcaption>
+      </figure>
+    </div>
+    <p class="menu__note">※写真はイメージ（フリー素材）です。開店後は実際のお店の写真に差し替えてご利用ください。</p>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section class="section section--dark" id="info">
+    <div class="section__head">
+      <p class="section__en">INFORMATION</p>
+      <h2 class="section__title">店舗情報</h2>
+    </div>
+    <div class="info">
+      <dl class="info__table">
+        <div><dt>店名</dt><dd>居酒屋 燗（かん）</dd></div>
+        <div><dt>住所</dt><dd>〒000-0000 ○○県○○市○○町1-2-3 ○○ビル 1F</dd></div>
+        <div><dt>電話</dt><dd><a href="tel:00-0000-0000">00-0000-0000</a></dd></div>
+        <div><dt>営業時間</dt><dd>17:00 〜 24:00（L.O. 23:30）</dd></div>
+        <div><dt>定休日</dt><dd>日曜日・祝日</dd></div>
+        <div><dt>席数</dt><dd>カウンター8席 / テーブル24席 / 個室あり</dd></div>
+        <div><dt>支払い</dt><dd>現金 / 各種クレジットカード / 電子マネー / QR決済</dd></div>
+      </dl>
+      <div class="info__map">
+        <div class="info__map-placeholder">
+          <p>ここに地図（Googleマップ等）を埋め込めます</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ご予約 -->
+  <section class="reserve" id="reserve">
+    <div class="reserve__inner">
+      <p class="section__en">RESERVATION</p>
+      <h2 class="reserve__title">ご予約・お問い合わせ</h2>
+      <p class="reserve__lead">ご宴会・貸切のご相談も承ります。お気軽にお電話ください。</p>
+      <a href="tel:00-0000-0000" class="reserve__tel">📞 00-0000-0000</a>
+      <p class="reserve__hours">受付時間 16:00〜24:00</p>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <p class="footer__logo">居酒屋 燗</p>
+    <p class="footer__copy">© 2026 居酒屋 燗 All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
